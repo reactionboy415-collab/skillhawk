@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Least privilege",
+  "tip": "Specify the exact permission or resource scope involved, such as 'Excessive write access to production secrets', instead of a generic title. This helps responders quickly assess the risk and implement more restrictive controls."
+}
